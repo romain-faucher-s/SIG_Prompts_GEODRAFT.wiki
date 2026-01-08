@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki prompts SIG
+# Bienvenue sur le wiki Les prompts SIG
 ---
 Sommaire
 ---
@@ -7,11 +7,11 @@ Sommaire
 ## 🎯 **3 Prompts pour SIG**
 
 ### ASPECCT 
-[ASPECCT](Definition_ASPECCT)
+[Definition ASPECCT](Definition_ASPECCT)
 ### DROACFT
-[DROACFT](Definition_DROACFT)
+[Definition DROACFT](Definition_DROACFT)
 ### GEODRAFT
-[GEODRAFT](Definition_GEODRAFT)
+[Definition GEODRAFT](Definition_GEODRAFT)
 
 ### Pour qui?  Pourquoi ?
 | Framework | Public | Usage SIG |
@@ -23,6 +23,14 @@ Sommaire
 
 
 ## 🎯 SIG-Prompts-GEO-DRAFT
+
+
+### GEODRAFT pour les utilisateurs SIG ADL 
+[GEODRAFT pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
+
+[GEODRAFT pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
+
+
 **Templates prompts IA optimisés pour géomaticiens** (QGIS/PostGIS/ArcGIS)
 
 [(https://img.shields.io/github/stars/ton_nom/SIG-Prompts-GEO-DRAFT)](https://github.com/ton_nom/SIG-Prompts-GEO-DRAFT)
