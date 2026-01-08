@@ -33,11 +33,7 @@ Sommaire
 
 # 🚀Les Prompts rapides
 [prompts GEO-DRAFT : Rapide (copie-colle)](prompt_rapide)
-
-## Prompts GEO-DRAFT : Ultra Rapide (copie-colle)
 [prompts GEO-DRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
-**Exemple carte QGIS** :  
-`G:DDT débutant E:QGIS Win O:Carte pop D:Excel NOM+POP R:Coach A:Étapes F:Liste1-5 T:Simple`
 
 # 🚀 Conclusion 
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
