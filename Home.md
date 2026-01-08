@@ -37,6 +37,8 @@ Sommaire
 
 [Le prompt utilisé dans openai](TU_openai)
 
+[Comparatif des 2 prompts](Compa_TU)
+
 # 🚀Les Prompts rapides:
 [prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
 
