@@ -26,9 +26,9 @@ Sommaire
 
 # 🚀  GEODRAFT pour les utilisateurs SIG ADL: 
 
-[pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
+[Pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
-[pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
+Ppour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
 # 🚀Un exemple de prompt utilisé dans 2 IA:
 
