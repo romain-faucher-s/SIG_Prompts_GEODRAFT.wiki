@@ -1,5 +1,3 @@
-Tableau GEODRAFT complet - Copie directe GitHub Markdown
-text
 | Élément | Nom complet | Question clé | But GEO-DRAFT | Contenu SIG | Exemple SIG |
 |---------|-------------|--------------|---------------|-------------|-------------|
 | **G** | Groupe cible | Qui + niveau SIG ? | Adapter vocabulaire SIG | - Débutant/confirme/expert/admin<br>- Formation/production/support | **Géomaticien débutant QGIS**, formation, premières cartes [conversation_history:1] |
