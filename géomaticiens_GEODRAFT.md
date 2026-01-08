@@ -1,13 +1,21 @@
 Pour faciliter vos premiers pas, copiez-collez ce modèle et remplissez chaque ligne.
  
 Voici un exemple pour une demande de création de carte simple :
+
     • G (Groupe SIG): Assistant DDT
+
     • E (Environnement): QGIS Win
+
     • O (Objectif métier): Carte pop
+
     • D (Données): Excel NOM+POP
+
     • R (Rôle SIG): Coach patient
+
     • A (Action SIG): Explique étapes
+
     • F (Format): Liste 1-5
+
     • T (Tech/Tonalité): Simple collègue
 
 **Conseils pour l'Itération et l'Amélioration Continue**
