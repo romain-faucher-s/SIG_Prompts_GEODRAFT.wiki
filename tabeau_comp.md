@@ -1,6 +1,6 @@
 | Critère           | ASPECCT                     | DROACFT                                   | GEODRAFT                           | Recommandation / Notes                                         |
 |------------------|-----------------------------|-------------------------------------------|------------------------------------|----------------------------------------------------------------|
-| Philosophie       | Procédurale (workflow)       | Stratégique (audience)                    | Métier SIG (données/outils)        | ASPECCT = rapide, DROACFT = profondeur, GEO-DRAFT = spécialisé |
+| Philosophie       | Procédurale (workflow) | Stratégique (audience) | Métier SIG (données/outils)  | ASPECCT = rapide, DROACFT = profondeur, GEODRAFT = spécialisé |
 | Nombre étapes     | 7                             | 7                                         | 8                                  | Toutes équilibrées                                             |
 | Point départ      | Action (tâche)               | Destination (qui)                         | Groupe (profil SIG)                | GEODRAFT contextualise SIG dès le début                       |
 | Rôle IA           | Persona fonctionnel           | Rôle + posture + éthique                  | Rôle SIG expert                     | GEODRAFT le plus métier-spécifique                            |
