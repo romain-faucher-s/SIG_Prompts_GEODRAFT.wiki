@@ -22,63 +22,28 @@ Sommaire
 
 
 
-## 🎯 SIG-Prompts-GEO-DRAFT
+## 🎯  GEODRAFT pour les utilisateurs SIG ADL 
 
-
-### GEODRAFT pour les utilisateurs SIG ADL 
 [GEODRAFT pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
 [GEODRAFT pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
 
-**Templates prompts IA optimisés pour géomaticiens** (QGIS/PostGIS/ArcGIS)
+# 🌍 Prompts GEO-DRAFT : Rapide (copie-colle)
 
-[(https://img.shields.io/github/stars/ton_nom/SIG-Prompts-GEO-DRAFT)](https://github.com/ton_nom/SIG-Prompts-GEO-DRAFT)
-[(https://img.shields.io/github/forks/ton_nom/SIG-Prompts-GEO-DRAFT)](https://github.com/ton_nom/SIG-Prompts-GEO-DRAFT)
-
-## 🎯 **Démarrer en 30 secondes**
-```markdown
-G:Assistant DDT 
-E:QGIS Win
-O:Carte pop 
-D:Excel NOM+POP 
-R:Coach patient 
-A:Explique étapes 
-F:Liste 1-5 
-T:Simple collègue
-
-## *🎯 Prompts rapides (3 min)**
-
-**Crée `templates/GEO-DRAFT_SIG.md`** :
-```markdown
-
-
-
-## Vues urbanisées de l'architecture Géo-IDE selon une démarche SOA
-
-[](geoide_projet_vue_urbanisee_soa)
-
-## Principes généraux de conception et d'implémentation dans Géo-IDE
-
-[Principes généraux de conception et d'implémentation dans Géo-IDE](geoide_projet_conception_implementation)
-
-## Politique de gestion des projets Géo-IDE
-
-[Politique de gestion des projets Géo-IDE](geoide_projet_gestion)
-
-# :earth_americas: Infrastructure Geo-IDE : informations générales
-
-## [Liste des organisations](geoide_liste_organisations) utilisatrices de Géo-IDE
-
-## Accompagnement
-
-- [Webstatic : Nos dépôts et leur fonctionnement](webstatics_gsg)
-- Gestion des ressources FOAD
-  - [Conception et organisation des ressources avec MyScenari](Conception%20et%20organisation%20des%20ressources%20avec%20MyScenari)
-  - [Stockage des sources des FOAD géomatiques](Stockage%20des%20sources%20des%20FOAD%20g%C3%A9omatiques)
-  - [Gérer parcours et contenu de formation sur SYFOADD](G%C3%A9rer%20parcours%20et%20contenu%20de%20formation%20sur%20SYFOADD)
-
-
+**G** : [Débutant DDT / Expert PostGIS]  
+**E** : [QGIS 3.x / PostGIS 15 / GeoServer]  
+**O** : À la fin, pouvoir [carte choroplèthe / ETL zonages]  
+**D** : [Geopackage COMMUNES(NOM,POP) / WFS IGN]  
+**R** : [Coach QGIS / Architecte SIG]  
+**A** : [Explique étapes / Propose schéma ETL]  
+**F** : [Liste 1-5 / Tables+checklist]  
+**T** : [Simple collègue / Technique concis]
+Version ultra-compacte (README)
+text
+# 🌍 Prompts GEO-DRAFT : Ultra Rapide (copie-colle)
+**Exemple carte QGIS** :  
+`G:DDT débutant E:QGIS Win O:Carte pop D:Excel NOM+POP R:Coach A:Étapes F:Liste1-5 T:Simple`
 
 # :books: Formations géomatiques
 
