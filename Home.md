@@ -33,18 +33,10 @@ Sommaire
 
 # 🚀Les Prompts rapides
 ## Prompts GEO-DRAFT : Rapide (copie-colle)
+[prompts GEO-DRAFT : Rapide (copie-colle)](prompt_rapide)
 
-**G** : [Débutant DDT / Expert PostGIS]  
-**E** : [QGIS 3.x / PostGIS 15 / GeoServer]  
-**O** : À la fin, pouvoir [carte choroplèthe / ETL zonages]  
-**D** : [Geopackage COMMUNES(NOM,POP) / WFS IGN]  
-**R** : [Coach QGIS / Architecte SIG]  
-**A** : [Explique étapes / Propose schéma ETL]  
-**F** : [Liste 1-5 / Tables+checklist]  
-**T** : [Simple collègue / Technique concis]
-Version ultra-compacte (README)
-text
 ## Prompts GEO-DRAFT : Ultra Rapide (copie-colle)
+[prompts GEO-DRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 **Exemple carte QGIS** :  
 `G:DDT débutant E:QGIS Win O:Carte pop D:Excel NOM+POP R:Coach A:Étapes F:Liste1-5 T:Simple`
 
