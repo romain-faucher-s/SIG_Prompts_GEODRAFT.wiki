@@ -22,14 +22,14 @@ Sommaire
 
 ### Comparatif des 3 prompts
 [Tableau comparatif  ](tabeau_comp)
-
+---
 
 # 🚀  GEODRAFT pour les utilisateurs SIG ADL: 
 
 [Pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
 [Pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
-
+---
 # 🚀Un exemple de prompt utilisé dans 2 IA:
 [Le prompt utilisé](TU)
 
@@ -38,12 +38,12 @@ Sommaire
 [Le prompt utilisé dans openai](TU_openai)
 
 [Comparatif des 2 prompts](Compa_TU)
-
+---
 # 🚀Les Prompts rapides:
 [prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
 
 [prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
-
+---
 # 🚀 Conclusion: 
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
 Nous avons vu que la structure est essentielle pour dépasser le simple dialogue et obtenir des résultats professionnels. 
