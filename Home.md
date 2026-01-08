@@ -22,14 +22,15 @@ Sommaire
 
 
 
-## 🎯  GEODRAFT pour les utilisateurs SIG ADL 
+## 🎯  GEODRAFT pour les utilisateurs SIG ADL: 
 
-[GEODRAFT pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
+[pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
-[GEODRAFT pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
+[pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
 
-# 🌍 Prompts GEO-DRAFT : Rapide (copie-colle)
+# 🚀Les Prompts rapides
+## Prompts GEO-DRAFT : Rapide (copie-colle)
 
 **G** : [Débutant DDT / Expert PostGIS]  
 **E** : [QGIS 3.x / PostGIS 15 / GeoServer]  
@@ -41,7 +42,7 @@ Sommaire
 **T** : [Simple collègue / Technique concis]
 Version ultra-compacte (README)
 text
-# 🌍 Prompts GEO-DRAFT : Ultra Rapide (copie-colle)
+## Prompts GEO-DRAFT : Ultra Rapide (copie-colle)
 **Exemple carte QGIS** :  
 `G:DDT débutant E:QGIS Win O:Carte pop D:Excel NOM+POP R:Coach A:Étapes F:Liste1-5 T:Simple`
 
