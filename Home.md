@@ -32,7 +32,6 @@ Sommaire
 
 
 # 🚀Les Prompts rapides
-## Prompts GEO-DRAFT : Rapide (copie-colle)
 [prompts GEO-DRAFT : Rapide (copie-colle)](prompt_rapide)
 
 ## Prompts GEO-DRAFT : Ultra Rapide (copie-colle)
