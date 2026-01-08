@@ -39,7 +39,7 @@ Ton :
 
 
 
-##_ Exemple de bloc prompt GEO-DRAFT (expert/admin, prêt à remplir)_
+## Exemple de bloc prompt GEO-DRAFT (expert/admin, prêt à remplir)
 ### G (Groupe) : Administrateur de base PostGIS pour une DDT, niveau expert SIG.
 ### E (Environnement) :
     • Base PostGIS hébergeant plusieurs référentiels (cadastre, adresses, zonages).
