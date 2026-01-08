@@ -1,23 +1,34 @@
-bienvenu sur le wiki prompts SIG
+# Bienvenue sur le wiki prompts SIG
 ---
 Sommaire
 ---
-# :earth_americas: Les prompts SIG
+# 🚀 Les prompts SIG
 
 ## 🎯 **3 Prompts pour SIG**
+
+### ASPECCT 
+[ASPECCT](Definition_ASPECCT)
+### DROACFT
+[DROACFT](Definition_DROACFT)
+### GEODRAFT
+[GEODRAFT](Definition_GEODRAFT)
+
+### Pour qui?  Pourquoi ?
 | Framework | Public | Usage SIG |
 |-----------|--------|-----------|
 | **ASPECCT** | Agents territoriaux | Cartes QGIS rapides |
 | **DROACFT** | Formateurs SIG | Cours prompts avancés |
 | **GEO-DRAFT** | Experts PostGIS | ETL/gouvernance données |
 
-## 🚀 SIG-Prompts-GEO-DRAFT
+
+
+## 🎯 SIG-Prompts-GEO-DRAFT
 **Templates prompts IA optimisés pour géomaticiens** (QGIS/PostGIS/ArcGIS)
 
 [(https://img.shields.io/github/stars/ton_nom/SIG-Prompts-GEO-DRAFT)](https://github.com/ton_nom/SIG-Prompts-GEO-DRAFT)
 [(https://img.shields.io/github/forks/ton_nom/SIG-Prompts-GEO-DRAFT)](https://github.com/ton_nom/SIG-Prompts-GEO-DRAFT)
 
-## 🚀 **Démarrer en 30 secondes**
+## 🎯 **Démarrer en 30 secondes**
 ```markdown
 G:Assistant DDT 
 E:QGIS Win
@@ -28,25 +39,16 @@ A:Explique étapes
 F:Liste 1-5 
 T:Simple collègue
 
-## **⚡ ÉTAPE 4 : Prompts rapides (3 min)**
+## *🎯 Prompts rapides (3 min)**
 
 **Crée `templates/GEO-DRAFT_SIG.md`** :
 ```markdown
-# GEODRAFT : Template SIG prêt-à-copier
 
-**G** : [Débutant DDT / Expert PostGIS]  
-**E** : [QGIS/PostGIS/ArcGIS]  
-**O** : [Carte choroplèthe / ETL zonages]  
-**D** : [Excel / Geopackage NOM+POP]  
-**R** : [Coach patient / Architecte SIG]  
-**A** : [Explique étapes / Schéma ETL]  
-**F** : [Liste 1-5 / Tables+checklist]  
-**T** : [Simple / Technique concis]
 
 
 ## Vues urbanisées de l'architecture Géo-IDE selon une démarche SOA
 
-[Vues urbanisées de l'architecture Géo-IDE selon une démarche SOA](geoide_projet_vue_urbanisee_soa)
+[](geoide_projet_vue_urbanisee_soa)
 
 ## Principes généraux de conception et d'implémentation dans Géo-IDE
 
