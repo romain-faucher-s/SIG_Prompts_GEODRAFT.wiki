@@ -20,6 +20,8 @@ Sommaire
 | **DROACFT** | Formateurs SIG | Cours prompts avancés |
 | **GEO-DRAFT** | Experts PostGIS | ETL/gouvernance données |
 
+### Comparatif des 3 prompts
+[Tableau comparatif  ](tabeau_comp)
 
 
 ## 🎯  GEODRAFT pour les utilisateurs SIG ADL: 
