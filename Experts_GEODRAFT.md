@@ -1,18 +1,17 @@
 ## GEODRAFT pour les Géomaticiens confirmés / experts
 ### G – Groupe cible (profil utilisateur)
 Public :
-    • Géomaticiens confirmés / experts.
-    • Administrateurs de données, responsables référentiels, DSI SIG.
+* Géomaticiens confirmés / experts.
+* Administrateurs de données, responsables référentiels, DSI SIG.
 ### E – Environnement SIG avancé
 Préciser :
-    • Logiciels : QGIS, PostGIS, ArcGIS Enterprise, GeoServer, etc.
-    • Contexte : infrastructure de données spatiales, production, diffusion web, automatisation.
-    • Contraintes : performances, sécurité, conformité (INSPIRE, CNIL, etc.).
+* Logiciels : QGIS, PostGIS, ArcGIS Enterprise, GeoServer, etc.
+* Contexte : infrastructure de données spatiales, production, diffusion web, automatisation.
+* Contraintes : performances, sécurité, conformité (INSPIRE, CNIL, etc.).
 ### O – Objectif métier / technique
-À la fin, l’utilisateur doit pouvoir :
-    • Concevoir / optimiser un modèle de données géographique.
-    • Documenter un flux ETL (FME, Python, GDAL) entre bases.
-    • Définir une stratégie de qualité / gouvernance des données.
+À la fin, l’utilisateur doit pouvoir Concevoir / optimiser un modèle de données géographique.
+* Documenter un flux ETL (FME, Python, GDAL) entre bases.
+* Définir une stratégie de qualité / gouvernance des données.
 ### D – Données (niveau expert)
 Indiquer :
     • Types : vecteurs multi-échelles, tuiles, rasters volumineux, flux temps réel.
@@ -36,8 +35,6 @@ Formes possibles :
 Ton :
     • Professionnel, concis, orienté décision.
     • Niveau : expert technique, vocabulaire SIG / base de données accepté.
-
-
 
 ## Exemple de bloc prompt GEO-DRAFT (expert/admin, prêt à remplir)
 ### G (Groupe) : Administrateur de base PostGIS pour une DDT, niveau expert SIG.
