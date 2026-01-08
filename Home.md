@@ -28,7 +28,7 @@ Sommaire
 
 [Pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
-Ppour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
+[Pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
 # 🚀Un exemple de prompt utilisé dans 2 IA:
 
