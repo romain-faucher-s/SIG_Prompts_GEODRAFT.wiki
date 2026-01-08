@@ -1,0 +1,8 @@
+**G** : [Débutant DDT / Expert PostGIS]  
+**E** : [QGIS 3.x / PostGIS 15 / GeoServer]  
+**O** : À la fin, pouvoir [carte choroplèthe / ETL zonages]  
+**D** : [Geopackage COMMUNES(NOM,POP) / WFS IGN]  
+**R** : [Coach QGIS / Architecte SIG]  
+**A** : [Explique étapes / Propose schéma ETL]  
+**F** : [Liste 1-5 / Tables+checklist]  
+**T** : [Simple collègue / Technique concis]
