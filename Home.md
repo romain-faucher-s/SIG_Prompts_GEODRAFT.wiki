@@ -18,7 +18,7 @@ Sommaire
 |-----------|--------|-----------|
 | **ASPECCT** | Agents territoriaux | Cartes QGIS rapides |
 | **DROACFT** | Formateurs SIG | Cours prompts avancés |
-| **GEO-DRAFT** | Experts PostGIS | ETL/gouvernance données |
+| **GEODRAFT** | Experts PostGIS | ETL/gouvernance données |
 
 ### Comparatif des 3 prompts
 [Tableau comparatif  ](tabeau_comp)
@@ -49,12 +49,12 @@ text
 `G:DDT débutant E:QGIS Win O:Carte pop D:Excel NOM+POP R:Coach A:Étapes F:Liste1-5 T:Simple`
 
 # 🚀 Conclusion 
-Ce manuel vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
+Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
 Nous avons vu que la structure est essentielle pour dépasser le simple dialogue et obtenir des résultats professionnels. 
 Chaque méthodologie possède sa propre spécificité : 
-ASPECCT pour l'efficacité procédurale, 
-DROACFT pour la profondeur stratégique
-GEO-DRAFT pour la précision technique SIG. 
+* ASPECCT pour l'efficacité procédurale, 
+* DROACFT pour la profondeur stratégique
+* GEO-DRAFT pour la précision technique SIG. 
 
 Enfin, l'approche par scénarios vous a donné une méthode pratique pour choisir le bon outil au bon moment.
 La prochaine étape vous appartient. Nous vous encourageons à expérimenter avec ces frameworks, à les adapter à vos propres défis et à développer votre expertise. En maîtrisant l'art de la rédaction de prompts, vous améliorerez non seulement votre efficacité quotidienne, mais vous ouvrirez également de nouvelles perspectives pour l'analyse et la valorisation des données territoriales.
@@ -94,10 +94,3 @@ La prochaine étape vous appartient. Nous vous encourageons à expérimenter ave
 ### Qualification et accompagnement de QGIS Desktop
 - [Qualification et accompagnement de QGIS Desktop](QGIS_qualification_accompagnement)
  
-
-## PostgreSQL
-
-- [Installation, sauvegarde et restauration de PostgreSQL sous Linux](postgresql_installation_sauvegarde_restauration)
-- [La console PSQL](la_console_psql)
-- [Documentation Utilisateur Géoinformations](https://geoinformations.metier.e2.rie.gouv.fr/postgresql-postgis-r702.html)
-
