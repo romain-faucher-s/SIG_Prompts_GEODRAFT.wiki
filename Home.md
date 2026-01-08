@@ -2,7 +2,7 @@
 ---
 Sommaire
 ---
-# 🚀 Les prompts SIG
+# 🚀 Les prompts SIG:
 
 ## 🎯 **3 Prompts pour SIG**
 
@@ -30,13 +30,17 @@ Sommaire
 
 [pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
+# 🚀Un exemple de prompt utilisé dans 2 IA:
+[Le prompt utilisé] (TU)
+[Le prompt utilisé dans tchatgpt](TU_tchatgpt)
+[Le prompt utilisé dans openai](TU_openai)
 
-# 🚀Les Prompts rapides
+# 🚀Les Prompts rapides:
 [prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
 
 [prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 
-# 🚀 Conclusion 
+# 🚀 Conclusion: 
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
 Nous avons vu que la structure est essentielle pour dépasser le simple dialogue et obtenir des résultats professionnels. 
 Chaque méthodologie possède sa propre spécificité : 
