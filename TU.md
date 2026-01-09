@@ -2,7 +2,7 @@
 
 **G** (Groupe) : Géomaticien débutant, en formation, découvre QGIS.
  
-**E **(Environnement) : QGIS 3.x sur Windows, projet de cartographie simple pour un rapport interne. 
+**E** (Environnement) : QGIS 3.x sur Windows, projet de cartographie simple pour un rapport interne. 
 
 **O** (Objectif) : À la fin, l’utilisateur doit pouvoir créer une carte choroplèthe de population par commune et l’exporter en PDF. 
 
@@ -14,4 +14,4 @@
 
 **F **(Format) : Réponse sous forme de liste numérotée avec des étapes courtes et claires. 
 
-**T **(Tonalité) : Ton calme, encourageant, sans jargon non expliqué.creation
+**T **(Tonalité) : Ton calme, encourageant, sans jargon non expliqué. creation
