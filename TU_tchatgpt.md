@@ -1,3 +1,4 @@
+**Le resultat pour Tchatgpt**
 Une methodologie-procédure détaillée pour créer une carte  choroplèthe
 Création d’une carte choroplèthe de population par commune dans QGIS
     1. Ouvrir QGIS
