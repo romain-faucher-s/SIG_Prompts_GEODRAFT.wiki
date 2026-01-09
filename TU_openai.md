@@ -1,4 +1,4 @@
-**Le résultat du mème prompt dans openai **
+**Le résultat du mème prompt dans openai**
 
 Voici un pas-à-pas simple et guidé pour créer ta carte choroplèthe de population par commune dans QGIS 
 1. Ouvrir QGIS et créer un nouveau projet
