@@ -27,7 +27,7 @@ Chaque méthodologie possède sa propre spécificité :
 |-----------|--------|-----------|
 | **ASPECCT** | Agents territoriaux | Cartes QGIS rapides |
 | **DROACFT** | Formateurs SIG | Cours prompts avancés |
-| **GEODRAFT** |Géomaticiens, Experts; Adl |SIG, ETL/gouvernance données |
+| **GEODRAFT** |Géomaticiens, Experts; ADL |SIG, ETL/gouvernance données |
 
 ## :earth_asia: Comparatif des 3 prompts
 [Tableau comparatif  ](tabeau_comp)
