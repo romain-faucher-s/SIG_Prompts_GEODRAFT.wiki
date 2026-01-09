@@ -13,7 +13,7 @@ Chaque méthodologie possède sa propre spécificité :
 ---
 # 🚀 Les prompts SIG:
 
-## 🎯 **3 Prompts pour SIG**
+## :earth_asia: **3 Prompts pour SIG**
 ### ASPECCT 
 [Definition ASPECCT](Definition_ASPECCT)
 ### DROACFT
@@ -22,14 +22,14 @@ Chaque méthodologie possède sa propre spécificité :
 [Definition GEODRAFT](Definition_GEODRAFT)
 
 
-## 🎯 Pour qui?  Pourquoi ?
+## :earth_asia: Pour qui?  Pourquoi ?
 | Framework | Public | Usage SIG |
 |-----------|--------|-----------|
 | **ASPECCT** | Agents territoriaux | Cartes QGIS rapides |
 | **DROACFT** | Formateurs SIG | Cours prompts avancés |
 | **GEODRAFT** |Géomaticiens, Experts; Adl |SIG, ETL/gouvernance données |
 
-## 🎯 Comparatif des 3 prompts
+## :earth_asia: Comparatif des 3 prompts
 [Tableau comparatif  ](tabeau_comp)
 
 ---
