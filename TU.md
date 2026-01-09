@@ -14,6 +14,6 @@
  
 **A** (Action) : Explique étape par étape comment créer la carte dans QGIS, du chargement des données à l’export PDF. 
 
-**F ** (Format) : Réponse sous forme de liste numérotée avec des étapes courtes et claires. 
+**F** (Format) : Réponse sous forme de liste numérotée avec des étapes courtes et claires. 
 
-**T ** (Tonalité) : Ton calme, encourageant, sans jargon non expliqué. creation
+**T** (Tonalité) : Ton calme, encourageant, sans jargon non expliqué. creation
