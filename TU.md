@@ -8,7 +8,9 @@
 
 **D** (Données) : 
 * Fichier : geopackage contenant une couche de communes avec les champs NOM_COM et POP. 
-* Système de coordonnées : Lambert 93. R (Rôle de l’IA) : Tu es un formateur SIG, très pédagogique, habitué aux débutants.
+* Système de coordonnées : Lambert 93. 
+
+**R** (Rôle de l’IA) : Tu es un formateur SIG, très pédagogique, habitué aux débutants.
  
 **A** (Action) : Explique étape par étape comment créer la carte dans QGIS, du chargement des données à l’export PDF. 
 
