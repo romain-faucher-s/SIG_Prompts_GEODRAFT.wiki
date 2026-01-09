@@ -34,7 +34,7 @@ Sommaire
 # 🚀Un exemple de prompt utilisé dans 2 IA:
 [Le prompt utilisé](TU)
 
-[Le prompt utilisé dans tchatgpt](TU_tchatgpt)
+[Résultat du prompt utilisé dans tchatgpt](TU_tchatgpt)
 
 [Le prompt utilisé dans openai](TU_openai)
 
