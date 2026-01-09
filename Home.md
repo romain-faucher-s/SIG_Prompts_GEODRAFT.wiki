@@ -54,11 +54,8 @@ Chaque méthodologie possède sa propre spécificité :
 # 🚀Les Prompts rapides:
 [Prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
 
-[Résultat avec Gemini](Res_R_Gem) 
-
 [Prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 
-[Résultat avec Gemini](Res_UR_Gem)
 ---
 # 🚀 Conclusion: 
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
