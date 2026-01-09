@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki Les prompts SIG
+# Bienvenue sur le wiki Prompts SIG pour **transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
 Sommaire
 ---
