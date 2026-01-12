@@ -41,7 +41,7 @@ Chaque méthodologie possède sa propre spécificité :
 [Pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
 ---
-# 🚀Un exemple de prompt utilisé dans 2 IA:
+# 🚀Un exemple de promptGEODRAFT utilisé dans 2 IA:
 [Le prompt utilisé](TU)
 
 [Résultat du prompt utilisé dans tchatgpt](TU_tchatgpt)
