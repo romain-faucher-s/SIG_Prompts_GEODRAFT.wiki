@@ -1,3 +1,9 @@
+##  **Le contexte**
+
+Ce prompt a pour objectif de structurer les résultats selon une méthode que j’ai conçue spécifiquement pour les professionnels du domaine de la géomatique et des SIG.
+
+
+
 | Élément | Nom complet | Question clé | But GEO-DRAFT | Contenu SIG | Exemple SIG |
 |---------|-------------|--------------|---------------|-------------|-------------|
 | **G** | Groupe cible | Qui + niveau SIG ? | Adapter vocabulaire SIG | - Débutant/confirme/expert/admin<br>- Formation/production/support | **Géomaticien débutant QGIS**, formation, premières cartes [conversation_history:1] |
