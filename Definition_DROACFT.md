@@ -1,3 +1,5 @@
+Ce prompt a pour objectif de structurer les résultats selon une méthode que j’ai conçue spécifiquement pour les professionnels du domaine de la formation et peut être aussi utilisé pour d'autres demandes.
+
 | Élément | Nom complet | Question clé | But DROACFT | Contenu à préciser | Exemple inspirant |
 |---------|-------------|--------------|-------------|-------------------|------------------|
 | **D** | Destination (Audience) | À qui s'adresse la réponse ? | Adapter langage/profondeur | - Niveau (débutant/intermédiaire/expert)<br>- Contexte (pro/perso/formation)<br>- Attentes/douleurs | **Entrepreneurs débutants IA**, non techniques, résultats rapides [conversation_history:1] |
