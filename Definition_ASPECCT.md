@@ -1,4 +1,5 @@
-**Le contexte**
+##  **Le contexte**
+
 Ce prompt propose de structurer le résultat selon une méthode utilisée par les grands cabinets de conseil (les "Big Four").
 
 
