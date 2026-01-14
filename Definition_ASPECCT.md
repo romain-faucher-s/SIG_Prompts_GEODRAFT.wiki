@@ -1,3 +1,8 @@
+**Le contexte**
+Ce prompt propose de structurer le résultat selon une méthode utilisée par les grands cabinets de conseil (les "Big Four").
+
+
+
 | Lettre | Élément | Question clé | But dans la logique ASPECCT | Contenu à préciser | Exemple inspirant |
 |--------|---------|--------------|----------------------------|-------------------|------------------|
 | A | Action | Que doit faire l’IA ? | Définir l’objectif précis dès le départ | Verbe d’action (créer, expliquer, analyser…)<br>Résultat final en 1 phrase | Créer une carte choroplèthe QGIS à partir d’Excel |
