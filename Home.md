@@ -4,9 +4,9 @@ Sommaire
 *  Introduction: 
 *  Les prompts SIG:
 *  GEODRAFT pour les utilisateurs SIG ADL: 
-*  Un exemple de prompt GEODRAFT utilisé dans 2 IA:
+*  Un  exemple de prompt GEODRAFT utilisé dans 2 IA:
 *  Les Prompts rapides:
-*  Le vocabulaire l'IA:
+*  Le  glossaire de l'IA:
 *  Conclusion: 
 ---
 # 🚀 Introduction: 
@@ -63,8 +63,8 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 
 [Prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 ---
-# 🚀 Le vocabulaire l'IA:
-[le lexique](lexique)
+# 🚀 Le  glossaire de l'IA:
+[Le  glossaire:](glossaire)
 ---
 # 🚀 Conclusion: 
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
