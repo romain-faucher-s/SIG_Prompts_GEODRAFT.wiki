@@ -1,8 +1,10 @@
 <html>
 Les objectifs de ce lexique sont de :
-    • connaître le vocabulaire de base pour s’acculturer à l intelligence artificielle
-    • pouvoir suivre des formations liées à l’IA . 
+*  connaître le vocabulaire de base pour s’acculturer à l intelligence artificielle
+*  pouvoir suivre des formations liées à l’IA . 
+
 Il est à noter que le format tableau a été préféré pour une lisibilité optimale et adapté. Les 44 définitions sont concises et que le lexique  a été créé et mis en forme par une IA (Perplexity)	
+
 
 
 Terme | Définition
