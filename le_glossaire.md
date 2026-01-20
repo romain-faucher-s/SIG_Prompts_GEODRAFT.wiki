@@ -1,5 +1,12 @@
 text
-# Glossaire IA/Géomatique pour RAG Ministériel
+# Glossaire IA/Géomatique
+Les objectifs de ce lexique sont de :
+
+* connaître le vocabulaire de base pour s’acculturer à l intelligence artificielle
+*     pouvoir suivre des formations liées à l’IA . 
+
+Il est à noter que le format tableau a été préféré pour une lisibilité optimale et adapté. 
+Les définitions sont concises et que le Glossaire a été créé par une IA (Perplexity)
 
 | Terme | Définition |
 |-------|------------|
@@ -46,4 +53,3 @@ text
 | **Workflow** | Automatisation rigide/scriptée vs agent autonome. Ex: n8n QGIS→PDF rapport. |
 | **XML** | Balises structurantes prompts complexes. Ex: `<GEOM>POLYGON...</GEOM>`. |
 
-> **Usage RAG** : Copie ce markdown dans `glossaire_ai_geomatique.md` puis chunk par ligne pour PostGIS/pgvector.
