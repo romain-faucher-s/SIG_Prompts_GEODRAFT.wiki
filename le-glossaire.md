@@ -8,8 +8,6 @@ Il est à noter que le format tableau a été préféré pour une lisibilité op
 
 Les définitions sont concises et que le lexique  a été créé par une IA (Perplexity)	
 
-text
-# Voici le glossaire
 
 | Terme | Définition |
 |-------|------------|
