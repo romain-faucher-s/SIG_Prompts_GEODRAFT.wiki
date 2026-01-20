@@ -1,61 +1,7 @@
 <html>
 <head>
 	
-	<title></title>
-	<meta name="generator" content="LibreOffice 7.3.7.2.M8 (Windows)"/>
-	<style type="text/css">
-		@page { size: 21cm 29.7cm; margin: 2cm }
-		th p { font-weight: bold; text-align: center; orphans: 0; widows: 0; background: transparent }
-		td p { orphans: 0; widows: 0; background: transparent }
-		h1 { margin-bottom: 0.21cm; background: transparent; page-break-after: avoid }
-		h1.western { font-family: "Liberation Sans", sans-serif; font-size: 18pt; font-weight: bold }
-		h1.cjk { font-family: "Microsoft YaHei"; font-size: 18pt; font-weight: bold }
-		h1.ctl { font-family: "Lucida Sans"; font-size: 18pt; font-weight: bold }
-		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
-		a:visited { color: #800000; text-decoration: underline }
-		a:link { color: #000080; text-decoration: underline }
-	</style>
-</head>
-<body lang="fr-FR" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">
-<font face="Liberation Serif, serif">Introduction&nbsp;:</font></h1>
-<p><br/>
-<br/>
 
-</p>
-<p><br/>
-<br/>
-
-</p>
-<p style="orphans: 2; widows: 2"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><span style="font-variant: normal"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">Les
-objectifs de </span></span></span></span><span style="font-variant: normal"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">ce
-lexique sont de&nbsp;:</span></span></span></span></font></font></p>
-<ul>
-	<li><p style="font-variant: normal; letter-spacing: normal; font-style: normal; orphans: 2; widows: 2">
-	<font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><b>connaître
-	le vocabulaire de base pour s’acculturer à l intelligence
-	artificielle</b></font></font></p>
-	<li><p style="orphans: 2; widows: 2"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><b><span style="font-variant: normal"><span style="letter-spacing: normal"><span style="font-style: normal">pouvoir
-	suivre des formations liées à l’IA </span></span></span><span style="font-variant: normal"><span style="letter-spacing: normal"><span style="font-style: normal">.</span></span></span>
-	</b></font></font>
-	</p>
-</ul>
-<p style="orphans: 2; widows: 2"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><span style="font-weight: normal">Il
-est à noter que le format tableau a été préféré </span></font></font><span style="font-variant: normal"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">pour
-une lisibilité optimale </span></span></span></font></font></span><span style="font-variant: normal"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">et
-</span></span></span></font></font></span><span style="font-variant: normal"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">adapté.
-Les 44 définitions sont concises </span></span></span></font></font></span><span style="font-variant: normal"><font face="Liberation Serif, serif"><font size="3" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">et
-que le lexique  a été créé et mis en forme par une IA
-(Perplexity)</span></span></span></font></font></span></p>
-<p style="orphans: 2; widows: 2"><br/>
-<br/>
-
-</p>
-<p style="orphans: 2; widows: 2"> 
-</p>
-<p style="orphans: 2; widows: 2; page-break-before: always"><br/>
-<br/>
-
-</p>
 
 Terme | Définition
 -- | --
