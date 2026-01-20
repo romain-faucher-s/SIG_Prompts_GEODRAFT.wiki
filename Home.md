@@ -1,6 +1,12 @@
 # Bienvenue sur le wiki Prompts SIG pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
 Sommaire
+# 🚀 Introduction: 
+# 🚀 Les prompts SIG:
+# 🚀 GEODRAFT pour les utilisateurs SIG ADL: 
+# 🚀 Un exemple de prompt GEODRAFT utilisé dans 2 IA:
+# 🚀 Les Prompts rapides:
+# 🚀 Conclusion: 
 ---
 # 🚀 Introduction: 
 Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
@@ -34,14 +40,14 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 
 ---
 
-# 🚀  GEODRAFT pour les utilisateurs SIG ADL: 
+# 🚀 GEODRAFT pour les utilisateurs SIG ADL: 
 
 [Pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
 [Pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
 
 ---
-# 🚀Un exemple de prompt GEODRAFT utilisé dans 2 IA:
+# 🚀 Un exemple de prompt GEODRAFT utilisé dans 2 IA:
 [Le prompt utilisé](TU)
 
 [Résultat du prompt utilisé dans tchatgpt](TU_tchatgpt)
@@ -51,7 +57,7 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 [Comparatif des 2 prompts](Compa_TU)
 
 ---
-# 🚀Les Prompts rapides:
+# 🚀 Les Prompts rapides:
 [Prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
 
 [Prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
