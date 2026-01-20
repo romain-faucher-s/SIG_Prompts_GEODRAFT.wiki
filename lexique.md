@@ -6,7 +6,7 @@ Les objectifs de ce lexique sont de :
 
 Il est à noter que le format tableau a été préféré pour une lisibilité optimale et adapté. 
 
-Les 44 définitions sont concises et que le lexique  a été créé par une IA (Perplexity)	
+Les définitions sont concises et que le lexique  a été créé par une IA (Perplexity)	
 
 
 
