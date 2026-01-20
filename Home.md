@@ -64,6 +64,7 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 [Prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 ---
 # 🚀 Le vocabulaire l'IA:
+[le lexique](lexique)
 ---
 # 🚀 Conclusion: 
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
