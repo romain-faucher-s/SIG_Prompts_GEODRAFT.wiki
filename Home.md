@@ -5,10 +5,10 @@ Sommaire
 # 🚀 Introduction: 
 Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
-Chaque méthodologie possède sa propre spécificité : 
-* ASPECCT  pour l'efficacité procédurale, 
-* DROACFT  pour la profondeur stratégique
-* GEODRAFT pour la précision technique SIG. 
+> Chaque méthodologie possède sa propre spécificité : 
+> * ASPECCT  pour l'efficacité procédurale, 
+> * DROACFT  pour la profondeur stratégique
+> * GEODRAFT pour la précision technique SIG. 
 
 ---
 # 🚀 Les prompts SIG:
