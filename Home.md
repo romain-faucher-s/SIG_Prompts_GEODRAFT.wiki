@@ -60,10 +60,10 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 ---
 # 🚀 Les Prompts rapides:
 [Prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
-
 [Prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 ---
 # 🚀 Le  glossaire de l'IA:
+
 [Le  glossaire:](le_glossaire)
 ---
 # 🚀 Conclusion: 
