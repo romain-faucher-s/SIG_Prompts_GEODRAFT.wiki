@@ -7,12 +7,9 @@ Les objectifs de ce lexique sont de :
 Il est à noter que le format tableau a été préféré pour une lisibilité optimale et adapté. 
 
 Les définitions sont concises et que le lexique  a été créé par une IA (Perplexity)	
-
-
-
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
 Terme | Définition
 -- | --
 Agent (IA)/Agentique | Entité IA autonome qui planifie, exécute et auto-évalue ses actions via boucle (LLM + outils + mémoire). Ex: agent QGIS automatisé pour validation COVADIS.
@@ -56,8 +53,8 @@ SynthID | Filigrane invisible Google traçant contenus IA. Traçabilité rapport
 Tokens (Jetons) | Unités texte LLM (~4car=1token). 200K tokens = ~150K mots.
 Vector Database | Stockage embeddings similarité sémantique. PostGIS+pgvector = RAG géo ultime.
 Workflow (Flux de travail) | Automatisation rigide/scriptée vs agent autonome. Ex: n8n QGIS→PDF rapport.
-XML | Balises structurantes prompts complexes. Ex: <GEOM>POLYGON...</GEOM>.
+XML | Balises structurantes prompts complexes. Ex: <GEOM>POLYGON...</GEOM>.
 
-</body></html><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
