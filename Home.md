@@ -1,12 +1,12 @@
 # Bienvenue sur le wiki Prompts SIG pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
 Sommaire
-# 🚀 Introduction: 
-# 🚀 Les prompts SIG:
-# 🚀 GEODRAFT pour les utilisateurs SIG ADL: 
-# 🚀 Un exemple de prompt GEODRAFT utilisé dans 2 IA:
-# 🚀 Les Prompts rapides:
-# 🚀 Conclusion: 
+#  Introduction: 
+# Les prompts SIG:
+# GEODRAFT pour les utilisateurs SIG ADL: 
+# Un exemple de prompt GEODRAFT utilisé dans 2 IA:
+# Les Prompts rapides:
+# Conclusion: 
 ---
 # 🚀 Introduction: 
 Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
