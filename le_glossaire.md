@@ -53,9 +53,7 @@ Les définitions sont concises et que le Glossaire a été créé par une IA (Pe
 | **Workflow** | Automatisation rigide/scriptée vs agent autonome. Ex: n8n QGIS→PDF rapport. |
 | **XML** | Balises structurantes prompts complexes. Ex: `<GEOM>POLYGON...</GEOM>`. |
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h3>Lexique IA – version experte</h3>
+
 Terme | Définition (niveau expert)
 -- | --
 AEO / GEO (Answer & Generative Engine Optimization) | Ensemble de techniques visant à optimiser la visibilité et la citabilité des contenus dans les réponses produites par les moteurs d’IA générative et agents conversationnels.
@@ -86,8 +84,4 @@ Stacking d’outils IA | Intégration coordonnée de plusieurs outils et service
 Token | Unité élémentaire de traitement du texte utilisée par les modèles de langage pour le calcul et le contexte.
 Vector database | Base de données spécialisée dans le stockage et la recherche de représentations vectorielles (embeddings), notamment pour le RAG.
 Workflow | Séquence structurée d’actions automatisées, généralement déterministe, par opposition à un agent autonome.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
