@@ -6,7 +6,7 @@ Les objectifs de ce lexique sont de :
 * pouvoir suivre des formations liées à l’IA . 
 
 Il est à noter que le format tableau a été préféré pour une lisibilité optimale et adapté. 
-Les définitions sont concises et que le Glossaire a été créé par une IA (Perplexity)
+Les définitions sont concises et que le Glossaire a été créé par plusieurs IA.
 
 
 Terme | Définition
