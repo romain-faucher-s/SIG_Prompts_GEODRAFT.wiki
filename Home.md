@@ -34,14 +34,14 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 |-----------|--------|-----------|
 | **ASPECCT** | Agents territoriaux | Cartes QGIS rapides |
 | **DROACFT** | Formateurs SIG | Cours prompts avancés |
-| **GEODRAFT** |Géomaticiens, Experts; ADL |SIG, ETL/gouvernance données |
+| **GEO-DRAFT** |Géomaticiens, Experts; ADL |SIG, ETL/gouvernance données |
 
 ## :earth_asia: Comparatif des 3 prompts
 [Tableau comparatif  ](tabeau_comp)
 
 ---
 
-# 🚀 GEODRAFT pour les utilisateurs SIG ADL: 
+# 🚀 GEO-DRAFT pour les utilisateurs SIG ADL: 
 
 [Pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
 
