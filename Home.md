@@ -13,7 +13,7 @@ Sommaire
 Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
 
-Le prompt est **l’interface “langage naturel” entre l’humain et le modèle **: 
+Le prompt est ** l’interface “langage naturel” entre l’humain et le modèle: **  
 c’est la manière la plus simple de programmer un comportement sans écrire de code.
 
 > Chaque méthodologie possède sa propre spécificité : 
