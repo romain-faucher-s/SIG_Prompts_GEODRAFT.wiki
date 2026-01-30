@@ -2,6 +2,7 @@
 
 Sommaire
 *  Introduction: 
+*  Les Objectifs :
 *  Les prompts SIG:
 *  GEODRAFT pour les utilisateurs SIG ADL: 
 *  Un  exemple de prompt GEODRAFT utilisé dans 2 IA:
@@ -12,24 +13,37 @@ Sommaire
 # 🚀 Introduction: 
 Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
-
+---
+# 🚀 Les objectifs :
 Le prompt est **l’interface langage naturel entre l’humain et le modèle:**  
 c’est la manière la plus simple de programmer un comportement sans écrire de code.
 
-> Chaque méthodologie possède sa propre spécificité : 
-> * ASPECCT  pour l'efficacité procédurale, 
-> * DROACFT  pour la profondeur stratégique
-> * GEODRAFT pour la précision technique SIG. 
+Les prompts bien conçus réduisent drastiquement les recherches inutiles et donc l'empreinte carbone de l'IA. Voici pourquoi et comment 👍 
+ 
+5 prompts simples = 5 requêtes serveur
+1 prompt complexe = 1 requête serveur
+
+MAUVAIS (5 échanges) :
+1. "Qu'est-ce que QGIS ?"
+2. "En français"
+3. "Explique simplement" 
+4. "Donne un exemple"
+5. "Format formation"
+
+✅ BON (1 prompt) :
+"Explique QGIS aux débutants en IA (français simple, 3 exemples concrets, format formation 90min)"
+
+Économie prouvée : +31 points EcoIndex, soit 109 616 kg CO₂ et 1,6 million litres d'eau en moins **pour 100 000 utilisateurs**.
 
 ---
-# 🚀 Les prompts SIG:
+# 🚀 Les prompts SIG:> Chaque méthodologie possède sa propre spécificité : 
 
 ## :earth_asia: **3 Prompts pour SIG**
-### ASPECCT 
+### ASPECCT pour l'efficacité procédurale, 
 [Definition ASPECCT](Definition_ASPECCT)
-### DROACFT
+### DROACFT pour la profondeur stratégique
 [Definition DROACFT](Definition_DROACFT)
-### GEODRAFT
+### GEODRAFT pour la précision technique SIG. 
 [Definition GEODRAFT](Definition_GEODRAFT)
 
 
