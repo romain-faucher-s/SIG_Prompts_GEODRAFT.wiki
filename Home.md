@@ -104,7 +104,7 @@ Nous avons vu que la structure est essentielle pour dépasser le simple dialogue
 Chaque méthodologie possède sa propre spécificité : 
 * ASPECCT pour l'efficacité procédurale, 
 * DROACFT pour la profondeur stratégique
-* GEODRAFT pour la précision technique SIG. 
+* GEO-DRAFT pour la précision technique SIG. 
 
 Enfin, l'approche par scénarios vous a donné une méthode pratique pour choisir le bon outil au bon moment.
 La prochaine étape vous appartient. Nous vous encourageons à expérimenter avec ces frameworks, à les adapter à vos propres défis et à développer votre expertise. En maîtrisant l'art de la rédaction de prompts, vous améliorerez non seulement votre efficacité quotidienne, mais vous ouvrirez également de nouvelles perspectives pour l'analyse et la valorisation des données territoriales.
