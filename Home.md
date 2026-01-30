@@ -19,7 +19,9 @@ Le prompt est **l’interface langage naturel entre l’humain et le modèle:**
 c’est la manière la plus simple de programmer un comportement sans écrire de code.
 
 Les prompts bien conçus réduisent drastiquement les recherches inutiles et donc l'empreinte carbone de l'IA. Voici pourquoi et comment: 
+
 _Exemple 1:_
+
 5 prompts simples = 5 requêtes serveur
 1 prompt complexe = 1 requête serveur
 
@@ -34,6 +36,7 @@ _Exemple 1:_
 "Explique QGIS aux débutants en IA (français simple, 3 exemples concrets, format formation 90min)"
 
 _Exemple 2:_ 
+
 Réduction des "hallucinations" = Moins de vérifications
 Prompt mal cadré → LLM invente → Tu relances 3 fois
 Prompt précis → Réponse directe → 1 appel
