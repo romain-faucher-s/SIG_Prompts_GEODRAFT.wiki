@@ -2,10 +2,10 @@
 
 Sommaire
 *  Introduction: 
-*  Les Objectifs :
+*  Les objectifs :
 *  Les prompts SIG:
-*  GEODRAFT pour les utilisateurs SIG ADL: 
-*  Un  exemple de prompt GEODRAFT utilisé dans 2 IA:
+*  GEOD-RAFT pour les utilisateurs SIG ADL: 
+*  Un  exemple de prompt GEO-DRAFT utilisé dans 2 IA:
 *  Les Prompts rapides:
 *  Le  glossaire de l'IA:
 *  Conclusion: 
@@ -47,8 +47,8 @@ Prompt précis → Réponse directe → 1 appel
 [Definition ASPECCT](Definition_ASPECCT)
 ### DROACFT pour la profondeur stratégique
 [Definition DROACFT](Definition_DROACFT)
-### GEODRAFT pour la précision technique SIG. 
-[Definition GEODRAFT](Definition_GEODRAFT)
+### GEO-DRAFT pour la précision technique SIG. 
+[Definition GEODRAFT](Definition_GEOD-RAFT)
 
 
 ## :earth_asia: Pour qui?  Pourquoi ?
@@ -65,12 +65,12 @@ Prompt précis → Réponse directe → 1 appel
 
 # 🚀 GEO-DRAFT pour les utilisateurs SIG ADL: 
 
-[Pour les géomaticiens débutants ](géomaticiens_GEODRAFT)
+[Pour les géomaticiens débutants ](géomaticiens_GEO-DRAFT)
 
-[Pour les géomaticiens experts & administrateurs de données](experts_GEODRAFT)
+[Pour les géomaticiens experts & administrateurs de données](experts_GEO-DRAFT)
 
 ---
-# 🚀 Un exemple de prompt GEODRAFT utilisé dans 2 IA:
+# 🚀 Un exemple de prompt GEO-DRAFT utilisé dans 2 IA:
 [Le prompt utilisé](TU)
 
 [Résultat du prompt utilisé dans tchatgpt](TU_tchatgpt)
@@ -82,9 +82,9 @@ Prompt précis → Réponse directe → 1 appel
 ---
 # 🚀 Les Prompts rapides:
 
-[Prompts GEODRAFT : Rapide (copie-colle)](prompt_rapide)
+[Prompts GEO-DRAFT : Rapide (copie-colle)](prompt_rapide)
 
-[Prompts GEODRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
+[Prompts GEO-DRAFT : Ultra Rapide (copie-colle)](prompt_ultra_rapide)
 
 ---
 # 🚀 Le  glossaire de l'IA:
