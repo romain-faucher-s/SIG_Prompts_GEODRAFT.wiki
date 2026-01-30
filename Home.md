@@ -40,6 +40,7 @@ _Exemple 2:_
 Réduction des "hallucinations" = Moins de vérifications
 Prompt mal cadré → LLM invente → Tu relances 3 fois
 Prompt précis → Réponse directe → 1 appel
+
 Économie : 75% de requêtes en moins sur les tâches répétitives (rédaction, analyse docs).
 
 ---
