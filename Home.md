@@ -18,12 +18,12 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 Le prompt est **l’interface langage naturel entre l’humain et le modèle:**  
 c’est la manière la plus simple de programmer un comportement sans écrire de code.
 
-Les prompts bien conçus réduisent drastiquement les recherches inutiles et donc l'empreinte carbone de l'IA. Voici pourquoi et comment 👍 
- 
+Les prompts bien conçus réduisent drastiquement les recherches inutiles et donc l'empreinte carbone de l'IA. Voici pourquoi et comment: 
+_Exemple 1:_
 5 prompts simples = 5 requêtes serveur
 1 prompt complexe = 1 requête serveur
 
-MAUVAIS (5 échanges) :
+❌ MAUVAIS (5 échanges):
 1. "Qu'est-ce que QGIS ?"
 2. "En français"
 3. "Explique simplement" 
@@ -33,7 +33,11 @@ MAUVAIS (5 échanges) :
 ✅ BON (1 prompt) :
 "Explique QGIS aux débutants en IA (français simple, 3 exemples concrets, format formation 90min)"
 
-Économie prouvée : +31 points EcoIndex, soit 109 616 kg CO₂ et 1,6 million litres d'eau en moins **pour 100 000 utilisateurs**.
+_Exemple 2:_ 
+Réduction des "hallucinations" = Moins de vérifications
+Prompt mal cadré → LLM invente → Tu relances 3 fois
+Prompt précis → Réponse directe → 1 appel
+Économie : 75% de requêtes en moins sur les tâches répétitives (rédaction, analyse docs).
 
 ---
 # 🚀 Les prompts SIG:> Chaque méthodologie possède sa propre spécificité : 
