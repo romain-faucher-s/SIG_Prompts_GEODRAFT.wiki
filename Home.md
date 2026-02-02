@@ -53,7 +53,7 @@ Prompt mal cadré → LLM invente → Tu relances 3 fois
 ### DROACFT pour la profondeur stratégique
 [Definition DROACFT](Definition_DROACFT)
 ### GEO-DRAFT pour la précision technique SIG. 
-[Definition GEODRAFT](Definition_GEOD-RAFT)
+[Definition GEODRAFT](Definition_GEO-DRAFT)
 
 
 ## :earth_asia: Pour qui?  Pourquoi ?
