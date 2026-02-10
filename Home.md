@@ -4,7 +4,6 @@ Sommaire
 *  Introduction: 
 *  Les objectifs :
 *  Les prompts SIG:
-*  GEOD-RAFT pour les utilisateurs SIG ADL: 
 *  Un  exemple de prompt GEO-DRAFT utilisé dans 2 IA:
 *  Les Prompts rapides:
 *  Le  glossaire de l'IA:
@@ -68,13 +67,6 @@ Prompt mal cadré → LLM invente → Tu relances 3 fois
 
 ---
 
-# 🚀 GEO-DRAFT pour les utilisateurs SIG ADL: 
-
-[Pour les géomaticiens débutants ](géomaticiens_GEO-DRAFT)
-
-[Pour les géomaticiens experts & administrateurs de données](experts_GEO-DRAFT)
-
----
 # 🚀 Un exemple de prompt GEO-DRAFT utilisé dans 2 IA:
 [Le prompt utilisé](TU)
 
