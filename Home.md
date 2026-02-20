@@ -1,4 +1,5 @@
-# Bienvenue sur le wiki Prompts SIG pour **utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
+# Bienvenue sur le wiki Prompts GEO-DRAFT
+**utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
 
 Sommaire
 *  Introduction: 
