@@ -1,5 +1,5 @@
-# Bienvenue sur le wiki Prompts GEO-DRAFT
-**utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.**
+# Bienvenue sur le wiki Prompts GEO-DRAF
+*Utiliser l'intelligence artificielle en un puissant allié pour vos missions géomatiques.*
 
 Sommaire
 *  Introduction: 
