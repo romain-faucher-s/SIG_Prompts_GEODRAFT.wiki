@@ -14,8 +14,7 @@ Ce wiki vous  présente les clés pour **utiliser l'intelligence artificielle en
 
 ---
 # 🚀 Les objectifs :
-Le prompt est **l’interface langage naturel entre l’humain et le modèle:**  
-c’est la manière la plus simple de programmer un comportement sans écrire de code.
+Le prompt est **l’interface langage naturel entre l’humain et le modèle:**  c’est la manière la plus simple de programmer un comportement sans écrire de code.
 
 Les prompts bien conçus réduisent drastiquement les recherches inutiles et donc l'empreinte carbone de l'IA. Voici pourquoi et comment: 
 
