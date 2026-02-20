@@ -45,8 +45,7 @@ Prompt mal cadré → LLM invente → Tu relances 3 fois
 
 ---
 # 🚀 Le prompt GEO-DRAFT : 
-### GEO-DRAFT pour la précision technique SIG. 
-[Definition GEO-DRAFT](Definition_GEO-DRAFT)
+## [Definition GEO-DRAFT](Definition_GEO-DRAFT)
 
 ---
 
