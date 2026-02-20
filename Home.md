@@ -45,7 +45,7 @@ Prompt mal cadré → LLM invente → Tu relances 3 fois
 
 ---
 # 🚀 Le prompt GEO-DRAFT : 
-## [Definition GEO-DRAFT](Definition_GEO-DRAFT)
+[Definition GEO-DRAFT](Definition_GEO-DRAFT)
 
 ---
 
@@ -72,13 +72,9 @@ Prompt mal cadré → LLM invente → Tu relances 3 fois
 
 ---
 # 🚀 Conclusion: 
-
 Ce wiki vous a présenté les clés pour transformer l'intelligence artificielle en un puissant allié pour vos missions géomatiques. 
 Nous avons vu que la structure est essentielle pour dépasser le simple dialogue et obtenir des résultats professionnels. 
-Chaque méthodologie possède sa propre spécificité : 
-* ASPECCT pour l'efficacité procédurale, 
-* DROACFT pour la profondeur stratégique
-* GEO-DRAFT pour la précision technique SIG. 
-
 Enfin, l'approche par scénarios vous a donné une méthode pratique pour choisir le bon outil au bon moment.
-La prochaine étape vous appartient. Nous vous encourageons à expérimenter avec ces frameworks, à les adapter à vos propres défis et à développer votre expertise. En maîtrisant l'art de la rédaction de prompts, vous améliorerez non seulement votre efficacité quotidienne, mais vous ouvrirez également de nouvelles perspectives pour l'analyse et la valorisation des données territoriales.
+La prochaine étape vous appartient. 
+Nous vous encourageons à expérimenter avec ces prompts, à les adapter à vos propres défis et à développer votre expertise. 
+En maîtrisant l'art de la rédaction de prompts, vous améliorerez non seulement votre efficacité quotidienne, mais vous ouvrirez également de nouvelles perspectives pour l'analyse et la valorisation des données territoriales.
