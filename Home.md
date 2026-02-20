@@ -3,8 +3,8 @@
 Sommaire
 *  Introduction: 
 *  Les objectifs :
-*  Les prompts SIG:
-*  Un  exemple de prompt GEO-DRAFT utilisé dans 2 IA:
+*  Le  prompt GEO-DRAFT :
+*  Un  exemple de GEO-DRAFT utilisé dans 2 IA:
 *  Les Prompts rapides:
 *  Le  glossaire de l'IA:
 *  Conclusion: 
@@ -44,26 +44,10 @@ Prompt mal cadré → LLM invente → Tu relances 3 fois
 Économie : 75% de requêtes en moins sur les tâches répétitives (rédaction, analyse docs).
 
 ---
-# 🚀 Les prompts SIG:> Chaque méthodologie possède sa propre spécificité : 
-
-## :earth_asia: **3 Prompts pour SIG**
-### ASPECCT pour l'efficacité procédurale, 
-[Definition ASPECCT](Definition_ASPECCT)
-### DROACFT pour la profondeur stratégique
-[Definition DROACFT](Definition_DROACFT)
+# 🚀 Le prompt GEO-DRAFT : 
 ### GEO-DRAFT pour la précision technique SIG. 
 [Definition GEO-DRAFT](Definition_GEO-DRAFT)
-
-
-## :earth_asia: Pour qui?  Pourquoi ?
-| Framework | Public | Usage SIG |
-|-----------|--------|-----------|
-| **ASPECCT** | Agents territoriaux | Cartes QGIS rapides |
-| **DROACFT** | Formateurs SIG | Cours prompts avancés |
 | **GEO-DRAFT** |Géomaticiens, Experts; ADL |SIG, ETL/gouvernance données |
-
-## :earth_asia: Comparatif des 3 prompts
-[Tableau comparatif  ](tabeau_comp)
 
 ---
 
